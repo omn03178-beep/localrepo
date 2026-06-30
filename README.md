@@ -1,5 +1,1 @@
-# omnaik
-This is my first Git repo.
-<br>
-Author - Om Naik(Apna-college)
-
+#This is my Local Repo
